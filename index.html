@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+</head>
+
+<body style="margin: 0">
+  <form onsubmit="handleFormSubmit(event)">
+    <label for="username">Selling Price</label>
+    <input type="number" name="username" id="username" />
+    <label for="email">Product Name:</label>
+    <input type="text" name="email" id="email" />
+    <label  name="phone" >Choose a category</label>
+    <select name="phone" id="phone">
+        <option>Choose option</option>
+        <option>Movie</option>
+        <option>Fuel</option>
+        <option>Food</option>
+        <option>Electricity</option>
+    </select>
+    <button type="submit">Submit</button>
+  </form>
+  <h2>Movie</h2>
+<ul id="movie-list"></ul>
+
+<h2>Fuel</h2>
+<ul id="fuel-list"></ul>
+
+<h2>Food</h2>
+<ul id="food-list"></ul>
+
+<h2>Electricity</h2>
+<ul id="electricity-list"></ul>
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.5.1/axios.min.js"></script>
+<script src="index.js"></script>
+
+</html>
